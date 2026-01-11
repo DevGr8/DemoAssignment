@@ -2,11 +2,113 @@
     <head>
         <title>HTML Practice Page</title>
         <meta>
+        <style>
+            h1{
+                text-align: center;
+                font-size: 60px;
+                text-shadow: 5px 5px 23px yellowgreen;
+            }
+            h1:hover{
+                color: blue;
+            }
+
+            h3{
+                color: rgb(255, 0, 221);
+                letter-spacing: 1.5px;
+                opacity: 60%;
+            }
+            .Intro{
+                background-color: aquamarine;
+                border-radius: 90%;
+                padding: 42px;
+                line-height: 40px;
+                text-align: center;
+                text-shadow: 3px 3px 14px;
+                transform: rotate(2deg);
+            }
+            .html_intro{
+                border: 1mm black solid;
+                background-color: burlywood;
+                border-radius: 40%;
+                padding: 10mm;
+                color: green;
+                transform: rotate(2deg);
+            }
+            hr{
+                height: 0.2cm;
+                width: 95%;
+                background-color: red;
+                border-radius: 50%;
+            }
+            pre{
+                background-color: black;
+                color: greenyellow;
+                font-family: monospace;
+                text-align: center;
+                padding: 7mm 7mm;
+                font-size: 9mm;
+                border-radius: 12mm;
+            }
+            .improve1{
+                list-style: none;
+                margin-bottom: 2cm;
+                background-color: cornsilk;
+            }
+            #improve2{
+                list-style-type: upper-roman;
+                font-weight: bold;
+                word-spacing: 0.3cm;
+            }
+            .video:hover{
+                text-decoration: solid underline;
+            }
+
+            .video{
+                color: rgb(255, 123, 0);
+                text-decoration: none;
+            }
+            
+            div{
+                background-color: wheat;
+                border-radius: 12px;
+                border: 1px solid whitesmoke;
+                box-shadow: 1px 5px 12px;
+                padding: 5px;
+            }
+
+            span{
+                font-size: larger;
+                color: blue;
+                font-weight: bolder;
+            }
+            #submit{
+                padding: 15px 30px;
+                border-radius: 10%;
+                box-shadow: 2px 2px 2px;
+                background-color: yellowgreen;
+            }
+            #submit:hover {
+                cursor: pointer;
+                background-color: rgb(12, 165, 165);
+                box-shadow: brown 4px 4px 3px;
+                transform:scale(79%) ;
+            }
+            .page-footer{
+                font-size: small;
+                color: grey;
+                text-align: center;
+            }
+            *{
+                margin: 15px;
+                padding: 5px;
+                max-width:100%;
+            }
+        </style>
     </head>
     <body>
 
-        <h1 id="Name">I'm Ayush Kumar Singh</h1>
-        <h3 style="color: blueviolet;">Currently a student at ITM Skill University</h3>
+        <h1 id="Name">Ayush Kumar Singh</h1>
+        <h3>Currently a student at ITM Skill University</h3>
         <p class="Intro">
             Hey I am <strong>Ayush Kumar Singh</strong>. <i>I am a Tech Enthusiast</i>, 
             <em>Python Developer</em>, and <b>MERN Stack Developer</b>.
@@ -15,11 +117,12 @@
             I am currently practicing HTML, which is the standard markup language for creating web pages.
         </p>
 
-        <hr style="color: red;">
+        <p class="html_intro">
+            HTML stands for <b>HyperText Markup Language </b> and is the standard markup language used to create and structure content on the World Wide Web. It serves as the fundamental building block for virtually all websites, defining elements like text, images, and links to make content visible and organized in a web browser.
+        </p>
 
-        <pre style="color: blue;">
-            This is a Life is a poem
-            which Starts to Ends
+        <pre>This is a Life is a poem
+                     which Starts to Ends
         </pre>
 
         <ul class="improve1">
@@ -34,13 +137,14 @@
             <li>by styling and making it look good</li>
         </ol>
         
-        <a href="https://youtube.com" target="_blank" class="video-link" style="color: red;">Youtube</a>
-        
+        <a href="https://youtube.com" target="_blank" class="video">Youtube</a>
+        <br><br>
         <div>
             This is a new Division paragraph, so the <span style="color: green;">above</span> post is the one I have written.
         </div>
-
-        <button id="submit" style="background-color: yellowgreen;">Submit</button>
+        <br><br>
+        <button id="submit" style="">Submit</button>
+        <hr style="color: red;">
 
         <footer class="page-footer" style="font-size: small;">
          Ayush Kumar Singh
